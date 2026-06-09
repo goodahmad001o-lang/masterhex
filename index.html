@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مستر هگز | وب‌سایت شخصی</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: rgba(255, 255, 255, 0.08);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --accent: #22c55e;
+      --border: rgba(255, 255, 255, 0.12);
+      --shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: radial-gradient(circle at top, #1e293b, var(--bg));
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.8;
+    }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+      padding: 32px 0 60px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 60px;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: var(--primary);
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 0.95rem;
+      opacity: 0.85;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 30px;
+      align-items: center;
+      margin-bottom: 60px;
+    }
+
+    .hero-text {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(12px);
+    }
+
+    .hero-text h1 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      margin-bottom: 16px;
+      line-height: 1.3;
+    }
+
+    .hero-text p {
+      color: var(--muted);
+      margin-bottom: 24px;
+      font-size: 1.05rem;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s ease;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #0f172a;
+    }
+
+    .btn-primary:hover {
+      background: #0ea5e9;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border-color: var(--border);
+      color: var(--text);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255,255,255,0.08);
+    }
+
+    .hero-card {
+      background: linear-gradient(180deg, rgba(56,189,248,0.18), rgba(34,197,94,0.15));
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .stat {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    .stat strong {
+      color: #fff;
+      display: block;
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    .section-title {
+      font-size: 1.4rem;
+      margin-bottom: 18px;
+      color: #fff;
+    }
+
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      margin-top: 50px;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      header {
+        justify-content: center;
+      }
+
+      nav {
+        text-align: center;
+      }
+
+      nav a {
+        margin: 0 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">مستر هگز</div>
+      <nav>
+        <a href="#about">درباره من</a>
+        <a href="#skills">مهارت‌ها</a>
+        <a href="#projects">پروژه‌ها</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div class="hero-text">
+        <h1>سلام، من مستر هگز هستم.<br>به دنیای کد خوش آمدی.</h1>
+        <p>
+          این یک وب‌سایت شخصی ساده اما شیک است که با HTML و CSS ساخته شده.
+          می‌توانی از همین‌جا مسیر ساخت سایت‌ها، نمونه‌کارها و پروژه‌های واقعی را شروع کنی.
+        </p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="#projects">دیدن پروژه‌ها</a>
+          <a class="btn btn-outline" href="#about">درباره من</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="stat">
+          <strong>وضعیت</strong>
+          <span>آنلاین و آماده توسعه</span>
+        </div>
+        <div class="stat">
+          <strong>محیط</strong>
+          <span>Acode + Local Server</span>
+        </div>
+        <div class="stat">
+          <strong>هدف</strong>
+          <span>ساخت پروژه‌های حرفه‌ای</span>
+        </div>
+      </div>
+    </div>
+
+    <section id="about">
+      <h2 class="section-title">درباره من</h2>
+      <div class="card">
+        <p>
+          من مستر هگز هستم و اینجا محل ساخت پروژه‌های وب من است.
+          فعلاً با یک سایت شخصی شروع کرده‌ایم و قدم‌به‌قدم آن را حرفه‌ای‌تر می‌کنیم.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">مهارت‌ها</h2>
+      <div class="skills">
+        <div class="card">
+          <h3>HTML</h3>
+          <p>ساختاردهی صفحات و ایجاد اسکلت اصلی سایت.</p>
+        </div>
+        <div class="card">
+          <h3>CSS</h3>
+          <p>طراحی ظاهر، رنگ‌ها، چیدمان و ریسپانسیو کردن.</p>
+        </div>
+        <div class="card">
+          <h3>JavaScript</h3>
+          <p>ایجاد تعامل، دکمه‌ها، انیمیشن‌ها و رفتار پویا.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 class="section-title">پروژه‌ها</h2>
+      <div class="projects">
+        <div class="card">
+          <h3>پروژه ۱</h3>
+          <p>وب‌سایت شخصی ساده برای معرفی خودت.</p>
+        </div>
+        <div class="card">
+          <h3>پروژه ۲</h3>
+          <p>صفحه لندینگ برای معرفی یک محصول یا خدمت.</p>
+        </div>
+        <div class="card">
+          <h3>پروژه ۳</h3>
+          <p>پروژه تعاملی با JavaScript در مراحل بعدی.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      ساخته شده با HTML و CSS توسط مستر هگز
+    </footer>
+  </div>
+</body>
+</html>

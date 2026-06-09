@@ -1,0 +1,5 @@
+body { background: #0b0e14; color: #fff; font-family: sans-serif; text-align: center; }
+nav { display: flex; justify-content: space-between; padding: 20px; background: #161b22; }
+.highlight { color: #58a6ff; }
+button { padding: 15px 30px; background: #238636; border: none; color: white; border-radius: 8px; cursor: pointer; margin-top: 20px; }
+button:hover { background: #2ea043; }
